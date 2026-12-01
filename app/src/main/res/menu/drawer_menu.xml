@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:checked="true"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_quiz"
+            android:icon="@drawable/ic_quiz"
+            android:title="@string/menu_quiz" />
+        <item
+            android:id="@+id/nav_musica"
+            android:icon="@drawable/ic_music_note"
+            android:title="@string/menu_musica" />
+        <item
+            android:id="@+id/nav_conteudo"
+            android:icon="@drawable/ic_menu_book"
+            android:title="@string/menu_conteudo" />
+        <item
+            android:id="@+id/nav_sobre"
+            android:icon="@drawable/ic_info"
+            android:title="@string/menu_sobre" />
+    </group>
+
+</menu>

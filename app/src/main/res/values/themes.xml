@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ProjetoPDMII" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/azul_botao</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondaryContainer">#FF1F3A66</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+        <item name="colorSurface">@color/barra</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/texto_secundario</item>
+        <item name="android:colorBackground">@color/fundo</item>
+    </style>
+
+    <style name="Theme.ProjetoPDMII" parent="Base.Theme.ProjetoPDMII" />
+</resources>

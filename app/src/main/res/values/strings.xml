@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">ProjetoPDMII</string>
+
+    <string name="abrir_menu">Abrir menu</string>
+    <string name="fechar_menu">Fechar menu</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_quiz">Quiz</string>
+    <string name="menu_musica">Música</string>
+    <string name="menu_conteudo">Conteúdo</string>
+    <string name="menu_sobre">Sobre</string>
+    <string name="drawer_subtitulo">Reflexão, música e conhecimento</string>
+    <string name="fechar">Fechar</string>
+
+    <string name="home_bemvindo">Bem-vindo!</string>
+    <string name="home_intro">Um espaço para pensar, ouvir e aprender. Toque no ☰ para navegar entre as telas.</string>
+    <string name="home_explore">Explore o app</string>
+    <string name="home_quiz_desc">Teste o que você aprendeu nos textos com 20 perguntas.</string>
+    <string name="home_musica_desc">Uma trilha sonora para acompanhar a reflexão.</string>
+    <string name="home_conteudo_desc">Textos sobre o absurdo, a solidão e a melancolia.</string>
+    <string name="home_frase_titulo">Para refletir</string>
+    <string name="home_frase">“É preciso imaginar Sísifo feliz.”</string>
+    <string name="home_frase_autor">Albert Camus, O Mito de Sísifo</string>
+
+    <string name="sobre_titulo">Desenvolvedor</string>
+    <string name="sobre_inicial">P</string>
+    <string name="sobre_nome">Petrus Freitas</string>
+    <string name="sobre_funcao">Estudante e desenvolvedor Android</string>
+    <string name="sobre_label_curso">Curso</string>
+    <string name="sobre_curso">Informática – Ensino Médio Integrado (6º período)</string>
+    <string name="sobre_label_instituicao">Instituição</string>
+    <string name="sobre_instituicao">IF Sul de Minas – Campus Poços de Caldas</string>
+    <string name="sobre_label_disciplina">Disciplina</string>
+    <string name="sobre_disciplina">PDM II</string>
+    <string name="sobre_label_email">E-mail</string>
+    <string name="sobre_email">petrus.freitas@alunos.ifsuldeminas.edu.br</string>
+    <string name="sobre_label_versao">Versão do app</string>
+    <string name="sobre_versao">1.0</string>
+    <string name="sobre_app_titulo">Sobre o app</string>
+    <string name="sobre_app_desc">Aplicativo desenvolvido durante as aulas de PDM II. Reúne um player de música, textos de reflexão filosófica e um quiz sobre o conteúdo dos textos.</string>
+
+    <string name="quiz_acertos">Acertos: %1$d</string>
+    <string name="quiz_erros">Erros: %1$d</string>
+    <string name="quiz_pergunta_x_de_y">Pergunta %1$d/%2$d</string>
+    <string name="quiz_percentual">%1$d%%</string>
+    <string name="quiz_verificar">Verificar</string>
+    <string name="quiz_proximo">Próximo</string>
+    <string name="quiz_finalizar">Finalizar</string>
+    <string name="quiz_reiniciar">Reiniciar quiz</string>
+    <string name="quiz_selecione">Selecione uma opção antes de verificar.</string>
+    <string name="quiz_fim_titulo">Quiz finalizado!</string>
+    <string name="quiz_fim_mensagem">Você acertou %1$d de %2$d perguntas (%3$d%%).</string>
+</resources>

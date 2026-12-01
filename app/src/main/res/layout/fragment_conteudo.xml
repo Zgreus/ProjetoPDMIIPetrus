@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="18dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/tituloTela"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="O Absurdo"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/imgSom"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:padding="7dp"
+            android:src="@drawable/play_circle_48px"
+            android:tint="#FFFFFF"
+            android:contentDescription="Música" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="8dp"
+        android:text="Albert Camus e a condição humana"
+        android:textColor="#AAAAAA"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/imgCapa"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginEnd="18dp"
+        android:layout_marginBottom="8dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/img7"
+        android:contentDescription="Imagem sobre o absurdo" />
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewpager"
+        android:layout_width="match_parent"
+        android:layout_height="230dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="18dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="8dp"
+        android:textColor="#FFFFFF"
+        android:textSize="21sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <TextView
+            android:id="@+id/textoFilosofia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="7dp"
+            android:text="O absurdo surge do confronto entre a busca humana por significado e o silêncio do mundo diante dessa busca.
+
+Para Albert Camus, perceber essa contradição não significa abandonar a vida, mas encarar a existência sem falsas certezas.
+
+Em O Mito de Sísifo, Camus utiliza Sísifo como representação da condição humana. Condenado a repetir eternamente a mesma tarefa, ele continua diante de uma realidade aparentemente sem sentido.
+
+A resposta de Camus ao absurdo é a revolta. Em vez de esperar por um significado absoluto, o indivíduo pode reconhecer a ausência de respostas definitivas e, ainda assim, escolher viver.
+
+Assim, o absurdo também pode representar liberdade: quando não existe um sentido previamente determinado, cabe ao indivíduo decidir como viver."
+            android:textColor="#DDDDDD"
+            android:textSize="18sp" />
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnVoltar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="18dp"
+        android:layout_marginBottom="12dp"
+        android:text="VOLTAR"
+        android:textSize="14sp" />
+
+</LinearLayout>
